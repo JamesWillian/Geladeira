@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1025831893393",
+    "project_id": "geladeira-3d1cb",
+    "storage_bucket": "geladeira-3d1cb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1025831893393:android:8722f6d8f789879a61c230",
+        "android_client_info": {
+          "package_name": "com.jammes.geladeira"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1025831893393-pkctt0qiug29rrnukjcqjlit32ruqbeh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.jammes.geladeira",
+            "certificate_hash": "bfc164bc6b2b3db99e6ad281f066ee65531077f2"
+          }
+        },
+        {
+          "client_id": "1025831893393-sob33jv2q88i592qld5q5qtjq5isd6br.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCb0XjrNWlNiIZ9ajXF5Gdo0RpwXEzoj6I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1025831893393-sob33jv2q88i592qld5q5qtjq5isd6br.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
